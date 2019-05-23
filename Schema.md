@@ -33,13 +33,15 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `post_id`         | integer   | not null, indexed, foreign key |             
+| `post_id`         | integer   | not null, indexed, foreign key |
+| `comment_id`      | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
 + `post_id` references `posts`
-+ index on `[:post_id, :user_id], unique: true`
++ `comment_id` references `comments`
++ index on `[:post_id, :user_id, :comment_id], unique: true`
 
 ## `comments`
 | column name       | data type | details                        |
