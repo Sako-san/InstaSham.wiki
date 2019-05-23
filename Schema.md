@@ -19,7 +19,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `post`               | image     | not null                       |
+| `post`               | image     | not null, indexed              |
 | `body`               | text      |                                |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
@@ -27,6 +27,7 @@
 
 + `author_id` references `users`
 + index on `author_id`
++ index on `image`
   
 ## `likes`
 | column name       | data type | details                        |
