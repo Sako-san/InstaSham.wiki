@@ -23,7 +23,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `post`               | image     | not null, indexed              |
+| `post`               | text      | not null, indexed              |
 | `location`           | text      | optional                       |
 | `body`               | text      | optional                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
@@ -32,8 +32,6 @@
 
 + `author_id` references `users`
 + index on `author_id`
-+ index on `image`
-+ index on `location`
   
 ## `likes`
 | column name       | data type | details                        |
@@ -46,8 +44,7 @@
 
 + `user_id` references `users`  
 + `post_id` references `posts`
-+ `comment_id` references `comments`
-+ index on `[:post_id, :user_id, :comment_id], unique: true`
++ index on `[:post_id, :user_id], unique: true`
 
 ## `comments`
 | column name       | data type | details                        |
