@@ -6,6 +6,8 @@
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
+| `name`            | string    | not null                  |
+| `bio`             | text      | optional                  |
 | `profile_image`   | string    | indexed                   |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
@@ -22,8 +24,8 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `post`               | image     | not null, indexed              |
-| `location`           | text      |                                |
-| `body`               | text      |                                |
+| `location`           | text      | optional                       |
+| `body`               | text      | optional                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
