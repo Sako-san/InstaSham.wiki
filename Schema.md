@@ -60,4 +60,14 @@
 + `post_id` references `posts`
 + index on `[:post_id, :user_id], unique: true`
 
-// We don't need a separate index for `post_id` or `user_id` because the first index adds it for us.
+## `follows`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `poster_id`       | integer   | not null, indexed, foreign key |
+| `follower_id`     | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+
++ index on `[:follower_id, :poster_id], unique: true`
