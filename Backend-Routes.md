@@ -7,7 +7,8 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users` - returns the user information and a display of their previous posts
++ `GET /api/users` - returns the user information in bulk
++ `GET /api/users/:id` - returns a single user's information 
 + `POST /api/users` - sign up
 
 ### `session`
