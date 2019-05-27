@@ -23,7 +23,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `post`               | text      | not null, indexed              |
+| `post`               | string    | not null, indexed              |
 | `location`           | text      | optional                       |
 | `body`               | text      | optional                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
