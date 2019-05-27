@@ -17,9 +17,3 @@ Our components are organized as follows:
   + `ProfileComponent`
   + `PostIndex`
     + `PostIndexItem`
-+ `/posts/new`
-  + `PostForm`
-+ `/posts/:postId`
-  + `PostShow`
-+ `/posts/:postId/edit`
-  + `PostForm`
