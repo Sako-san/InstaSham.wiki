@@ -26,7 +26,7 @@ InstaSham, an Instagram clone, is a social media application that allows users t
   + Users have a private dashboard of other user's posts
   + Users have a public profile of their own posts
 
-### 7. Following (06/05/2019, 0.5 days)
+### 7. Following (06/05/2019, 1 day)
   + Users can follow other users through a user's profile
 
 ### 8. Production README (06/05/2019, 0.5 days)
