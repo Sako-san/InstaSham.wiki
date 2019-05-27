@@ -7,8 +7,7 @@
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
 | `name`            | string    | not null                  |
-| `bio`             | text      | optional                  |
-| `profile_image`   | string    | indexed                   |         
+| `bio`             | text      | optional                  |        
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -23,7 +22,6 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `post`               | string    | not null, indexed              |
 | `location`           | text      | optional                       |
 | `body`               | text      | optional                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
